@@ -7,3 +7,5 @@
 *.db-shm
 *.csv
 /dist
+HANDOVER.md
+HANDOVER_*.md
