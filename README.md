@@ -14,7 +14,7 @@
 
 Working time and leave for a small Austrian team, with Arbeitszeitgesetz checks. One SQLite file, one binary that is both CLI and MCP server. Part of the back-office craft suite. **Not payroll**: no Lohnverrechnung, SV/LSt or ELDA.
 
-Status: **v0.3.0** (store + CLI + MCP + desktop window with the craft menu bar and Help suite, tested). Synthetic demo data only; not checked by a labour lawyer or Steuerberater.
+Status: **v0.3.1** (store + CLI + MCP + desktop window with the craft menu bar and Help suite, `candidate.hired` bus drain from hirecraft, NSIS installer + `.mcpb` bundle published on GitHub Releases, tested). Synthetic demo data only; not checked by a labour lawyer or Steuerberater.
 
 - How to use it day to day: [HELP.md](HELP.md)
 - What it is for and where it stops: [docs/PRD.md](docs/PRD.md)

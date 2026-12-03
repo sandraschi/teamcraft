@@ -18,7 +18,7 @@ Working time and leave for a small Austrian team, with Arbeitszeitgesetz checks,
 4. Make sure nobody is paid below the KV minimum.
 5. Feed real availability into project planning (taskcraft).
 
-## Today (v0.3.0)
+## Today (v0.3.1)
 
 - Desktop window `teamcraft-app` on the suite frame: time clock, monthly timesheet with AZG flags and balance to date, team absence calendar, leave request board (drag decides), balances, capacity, AZG findings, team with KV check. Every tool reachable (coverage test), high-contrast themes, Ctrl+wheel zoom, DE/EN.
 - Menu bar per the craft menu bar standard (v0.3.0): the shared bookends (File, Edit, View, Window, Help with the five-dialog Help suite) from `craft-biz-ui`, plus teamcraft's Insert, Modify and Commands and two File items; see the section at the end for the items as built. `--smoke` checks menu parity and glyph coverage.
