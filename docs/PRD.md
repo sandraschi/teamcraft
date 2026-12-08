@@ -1,5 +1,17 @@
 # teamcraft PRD
 
+## Part 1: What TeamCraft Is (For Founders & Friends)
+
+Even a small team of three to ten people quickly runs into everyday people-management questions: who is working this week, how many vacation days does everyone have left, are we accidentally scheduling someone past legal working-hour limits, and are we paying at least the mandatory collective-bargaining minimum wage?
+
+**TeamCraft** is a simple, local team-planning and working-time desk for small businesses. It keeps each team member's basic profile, tracks working hours and leave requests, checks Austrian working-time rules and minimum pay floors automatically so you catch mistakes early, and shows you realistic team capacity when planning projects.
+
+**What TeamCraft deliberately does not do:** It is not a payroll engine — it does not calculate social-security deductions, print payslips, or file employee registrations with the authorities. Payroll stays with your accountant or a dedicated payroll tool.
+
+---
+
+## Part 2: Engineering & Acceptance Specification
+
 ## What it is
 
 Working time and leave for a small Austrian team, with Arbeitszeitgesetz checks, a KV pay floor check and team capacity for planning. Not payroll. Pure Rust, ArtCraft pattern. Suite plan: `BACKOFFICE_CRAFT_SUITE.md`, section 4.3.
