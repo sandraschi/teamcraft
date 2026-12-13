@@ -1,3 +1,92 @@
+# TeamCraft Help
+
+## Get Started
+
+TeamCraft records working time and leave for a small Austrian team, checks the
+Arbeitszeitgesetz (AZG), compares pay with the KV minimum and shows team capacity. It is **not
+payroll**.
+
+### First steps
+
+1. **Start the window** with `start.bat` and press Load demo data to look around.
+2. **Add employees** with their code, name, weekly hours and start date.
+3. **Record time** on the Time clock (clock in and out), or add a past entry.
+4. **Confirm the week** in the Timesheet; confirmed weeks become read-only.
+5. **Run the AZG check** and decide open leave requests.
+
+## Functions
+
+- **Employees** with only work-relevant fields (hours, start, KV group, gross).
+- **Time clock and time entries**, night shifts, no overlaps.
+- **Week confirmation** that locks entries.
+- **AZG checks**: 10 h and 12 h days, 60 h weeks, 48 h average over 17 weeks, breaks, 11 h rest.
+- **Leave**: vacation, half days, sick days, approvals, balances, adjustments, Austrian holidays.
+- **KV check** against your own KV minimum table.
+- **Timesheet** per month (AZG section 26 record, CSV) and **capacity** per week.
+
+## Usage (GUI, CLI & MCP)
+
+### In the window
+
+Time clock, Timesheet, Absences, Leave requests, Balances, Capacity, AZG checks and Team.
+Ctrl+K opens every command with a form; F1 lists the shortcuts. The table "In the window" below
+maps each task to its place.
+
+### CLI
+
+```powershell
+teamcraft clock-in JM
+teamcraft clock-out JM --break 30
+teamcraft azg --from 01.11.2026 --to 30.11.2026
+teamcraft leave request JM vacation 21.12.2026 --to 31.12.2026
+```
+
+Add `--json` for machine-readable output; `teamcraft <command> --help` lists all options.
+
+### MCP
+
+`teamcraft mcp --allow-path <folder>` serves every command as a tool (`team_clock_in`,
+`team_azg_check`, `team_leave_decide`, `team_capacity` and the rest; full list in
+`docs/TOOLS.md`). Agent decisions are recorded with the actor `agent`.
+
+## Tips & Tricks
+
+- Confirm each week after checking it; it is the record an inspection will see.
+- Run the AZG check monthly, before problems pile up.
+- Use `--at` to correct a clock-in time instead of deleting the entry.
+- Import your KV table once a year when the new minimums apply.
+- Send next week's capacity to TaskCraft when you plan work.
+
+## Common Pitfalls & Safety
+
+- **Not payroll**: no social-security deductions, no payslips, no registrations.
+- **Confirmed weeks cannot be changed**; corrections go to the bookkeeper as a note.
+- **Time entries are not edited in place**; delete and add again (not in a confirmed week).
+- **AZG findings are not fixed automatically**; correct the data and check again.
+- **Approving leave over the balance is refused** unless you force it.
+- **No sensitive personal data** (SV number, address, bank account, health) is stored, on purpose;
+  a sick day is recorded without reason or note.
+- **No KV figures ship with the app**; the check is only as good as the table you import.
+- **The MCP server only reads the KV file and writes timesheets** in folders allowed with
+  `--allow-path`.
+
+## Planned Extensions
+
+From `docs/PRD.md` (as of 2026-12-13):
+
+- The Mitarbeiterkarte (not built): one employee page per person, specified with SetupCraft.
+  Founding staff would arrive from SetupCraft, later hires from HireCraft.
+
+## Other Crafts
+
+- **TaskCraft** receives weekly capacity (`capacity --emit`) and shows it in its status.
+- **HireCraft** hires (`candidate.hired`) open an employee record when the inbox is drained.
+- **SMBCraft** embeds TeamCraft.
+
+## Reference
+
+The task guide that follows was the whole of this file before 2026-12-13 and is kept as it was.
+
 # teamcraft help
 
 Task-oriented guide. Every command also exists as an MCP tool ([docs/TOOLS.md](docs/TOOLS.md)); add `--json` for machine-readable output; `teamcraft <command> --help` lists all options.
