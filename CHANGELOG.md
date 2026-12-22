@@ -1,6 +1,10 @@
 # Changelog
 
-## Unreleased - 2026-11-16
+## 0.4.0 - 2026-12-22
+
+- Window: eleven skins, and a tabbed Help Center with readable tables and links (craft-biz v0.3.7).
+- MIT and Apache-2.0 licence files; the source builds from a fresh clone, without a craft-biz checkout beside it.
+- Installer: asks you to close a running app before installing or uninstalling.
 
 - Docs only. The Mitarbeiterkarte (photo, personal data, hire date, position, current-work text, payroll inputs) is specified in `docs/PRD.md` and in `mcp-central-docs/projects/setupcraft/PRD.md`. The window does not have that page yet.
 - A `candidate.hired` event still opens a thin employee and still does not copy a wage. Founding staff will be written by SetupCraft with source `onboarding`. Later hires stay on the HireCraft path.

@@ -3193,7 +3193,7 @@ dependencies = [
 
 [[package]]
 name = "teamcraft-app"
-version = "0.3.1"
+version = "0.4.0"
 dependencies = [
  "chrono",
  "craft-biz",
@@ -3207,7 +3207,7 @@ dependencies = [
 
 [[package]]
 name = "teamcraft-core"
-version = "0.3.1"
+version = "0.4.0"
 dependencies = [
  "chrono",
  "craft-biz",
@@ -3218,7 +3218,7 @@ dependencies = [
 
 [[package]]
 name = "teamcraft-mcp"
-version = "0.3.1"
+version = "0.4.0"
 dependencies = [
  "clap",
  "craft-biz",
@@ -3229,7 +3229,7 @@ dependencies = [
 
 [[package]]
 name = "teamcraft-store"
-version = "0.3.1"
+version = "0.4.0"
 dependencies = [
  "chrono",
  "craft-biz",

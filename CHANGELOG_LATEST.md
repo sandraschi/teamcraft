@@ -1,3 +1,30 @@
+# TeamCraft v0.4.0
+
+**Pre-release**, because the README has no Implemented / Partial / Planned feature matrix yet.
+
+Changes since v0.3.1.
+
+## What is new
+
+- Window: eleven skins, and a tabbed Help Center with readable tables and links (craft-biz v0.3.7).
+- MIT and Apache-2.0 licence files; the source builds from a fresh clone, without a craft-biz checkout beside it.
+- Installer: asks you to close a running app before installing or uninstalling.
+
+## Downloads (Windows x64)
+
+- `teamcraft-0.4.0-setup.exe`: installer for your user account, no admin rights needed.
+- `teamcraft-app.exe`: the desktop window.
+- `teamcraft.exe`: command line and MCP server.
+- `teamcraft-v0.4.0.mcpb`: extension for Claude Desktop.
+- `teamcraft-0.4.0-windows-x64-portable.zip`: the same programs in one folder.
+- `SHA256SUMS.txt`: checksums.
+
+The files are not code-signed. If Windows SmartScreen warns, choose More info > Run anyway.
+
+---
+
+Earlier releases:
+
 # teamcraft v0.3.1
 
 Working time and leave for a small Austrian team, with Arbeitszeitgesetz checks. Not payroll. Local, one SQLite file. Windows x64.
