@@ -6,7 +6,7 @@ Even a small team of three to ten people quickly runs into everyday people-manag
 
 **TeamCraft** is a simple, local team-planning and working-time desk for small businesses. It keeps each team member's basic profile, tracks working hours and leave requests, checks Austrian working-time rules and minimum pay floors automatically so you catch mistakes early, and shows you realistic team capacity when planning projects.
 
-**What TeamCraft deliberately does not do:** It is not a payroll engine — it does not calculate social-security deductions, print payslips, or file employee registrations with the authorities. Payroll stays with your accountant or a dedicated payroll tool.
+**What TeamCraft deliberately does not do:** It is not a payroll engine - it does not calculate social-security deductions, print payslips, or file employee registrations with the authorities. Payroll stays with your accountant or a dedicated payroll tool.
 
 ---
 
